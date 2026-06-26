@@ -1,0 +1,4 @@
+# Baked into Docker image at build time (offline contest run).
+accelerate
+sentencepiece
+transformers==5.5.0

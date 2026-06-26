@@ -1,0 +1,26 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "alternate_model": "facebook/nllb-200-distilled-1.3B",
+  "src_lang": "rus_Cyrl",
+  "tgt_lang": "abk_Cyrl",
+  "extension": {
+    "required": true,
+    "seed_lang": "rus_Cyrl",
+    "method": "add_language_token_and_resize_embeddings"
+  },
+  "training": {
+    "learning_rate": 2e-5,
+    "per_device_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "num_epochs": 3,
+    "max_source_length": 256,
+    "max_target_length": 256,
+    "bidirectional_prob": 0.5,
+    "fp16": true,
+    "label_smoothing": 0.1
+  },
+  "inference": {
+    "num_beams": 5,
+    "max_new_tokens": 256
+  }
+}

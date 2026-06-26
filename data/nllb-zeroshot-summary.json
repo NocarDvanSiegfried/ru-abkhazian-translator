@@ -1,0 +1,11 @@
+{
+  "model": "facebook/nllb-200-distilled-600M",
+  "sample_size": 20,
+  "extended_abk_Cyrl": true,
+  "device": "cpu",
+  "mean_sentence_bleu": 2.56,
+  "corpus_bleu": 1.87,
+  "copy_baseline_reference": 5.03,
+  "seconds_per_item": 2.69,
+  "conclusion": "Zero-shot NLLB with abk_Cyrl extension is below copy-RU baseline; fine-tune on day 4 is required."
+}

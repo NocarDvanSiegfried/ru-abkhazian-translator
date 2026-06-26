@@ -1,0 +1,8 @@
+# Local NLLB fine-tuning only (not installed in contest Docker image).
+-r requirements-dev.txt
+datasets>=2.19.0
+accelerate>=1.1.0
+transformers>=4.44.0
+sentencepiece>=0.2.0
+torch>=2.2.0
+huggingface_hub>=0.24.0

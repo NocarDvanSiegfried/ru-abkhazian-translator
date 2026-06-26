@@ -1,0 +1,162 @@
+{
+  "name": "ru-abkhazian-translator",
+  "$schema": "node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": ".",
+  "targets": {
+    "example-input": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/create_example_input.py"
+      }
+    },
+    "official-examples": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/copy_official_examples.py"
+      }
+    },
+    "prepare-parallel": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/prepare_parallel.py"
+      }
+    },
+    "eval-dev-bleu": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/eval_dev_bleu.py"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "probe-nllb": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/probe_nllb_support.py"
+      }
+    },
+    "probe-nllb-zeroshot": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/probe_nllb_zeroshot.py --sample-size 100"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "download-nllb": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/download_nllb.py"
+      }
+    },
+    "train-nllb-dry": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/train_nllb.py --dry-run --max-train-samples 64 --max-dev-samples 16 --local-only"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "train-nllb-smoke": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/train_nllb.py --max-train-samples 512 --max-dev-samples 64 --epochs 1 --batch-size 2 --skip-eval --export-weights"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "export-nllb-weights": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/export_nllb_weights.py"
+      }
+    },
+    "eval-nllb-dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/eval_nllb_dev.py --limit 100"
+      }
+    },
+    "compare-dev-models": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/compare_dev_models.py --limit 100"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "benchmark-nllb": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/run_nllb_benchmark.py --limit 50"
+      }
+    },
+    "train-nllb-gpu": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "powershell -ExecutionPolicy Bypass -File scripts/train_nllb_gpu.ps1"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "local-smoke": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "powershell -ExecutionPolicy Bypass -File scripts/local_smoke.ps1"
+      }
+    },
+    "download-weights": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python download_weights.py"
+      }
+    },
+    "docker-build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "docker build -t ru-abkhazian-translator ."
+      }
+    },
+    "docker-smoke": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "powershell -ExecutionPolicy Bypass -File scripts/smoke_docker.ps1"
+      },
+      "dependsOn": ["example-input", "docker-build"]
+    },
+    "eval-bleu": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/eval_bleu.py --hypothesis out/output.json --reference data/official-example-output.json --report-per-item"
+      }
+    },
+    "package": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/package_submission.py"
+      },
+      "dependsOn": []
+    },
+    "package-dry": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/package_submission.py --dry-run"
+      }
+    },
+    "colab-finetune": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/colab_finetune.py"
+      },
+      "dependsOn": ["prepare-parallel"]
+    },
+    "preflight": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python scripts/preflight_submission.py --skip-tests"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "python -m unittest discover -s tests -v"
+      }
+    }
+  },
+  "tags": ["contest", "ml", "ru-ab"]
+}

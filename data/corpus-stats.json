@@ -1,0 +1,56 @@
+{
+  "source": "C:\\Users\\admin\\Desktop\\проекты\\DOJO\\ru-abkhazian-translator\\dataset\\ab-ru-parallel.csv",
+  "prepare": {
+    "raw_rows": 184868,
+    "valid_rows": 181409,
+    "deduped_rows": 181409,
+    "train_rows": 178409,
+    "dev_rows": 3000,
+    "rejected": {
+      "ab_missing_abkhaz_letters": 3402,
+      "ru_equals_ab": 57
+    }
+  },
+  "train": {
+    "count": 178409,
+    "ru_length": {
+      "mean": 86.6,
+      "median": 71,
+      "p90": 154,
+      "max": 2445
+    },
+    "ab_length": {
+      "mean": 86.3,
+      "median": 71
+    },
+    "length_buckets": {
+      "long": 56861,
+      "medium": 45464,
+      "short": 56969,
+      "very_long": 19115
+    },
+    "religious_fraction": 0.1205,
+    "abkhaz_marker_fraction": 1.0
+  },
+  "dev": {
+    "count": 3000,
+    "ru_length": {
+      "mean": 85.7,
+      "median": 71.0,
+      "p90": 154,
+      "max": 1539
+    },
+    "ab_length": {
+      "mean": 85.1,
+      "median": 70.0
+    },
+    "length_buckets": {
+      "long": 956,
+      "medium": 764,
+      "short": 958,
+      "very_long": 322
+    },
+    "religious_fraction": 0.1303,
+    "abkhaz_marker_fraction": 1.0
+  }
+}

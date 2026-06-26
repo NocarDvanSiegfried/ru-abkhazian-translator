@@ -1,0 +1,24 @@
+cwd=C:\Users\admin\Desktop\╨┐╤А╨╛╨╡╨║╤В╤Л\DOJO\ru-abkhazian-translator
+weights files: ['config.json', 'generation_config.json', 'model.safetensors', 'model_backend.json', 'tokenizer.json', 'tokenizer_config.json', 'training_args.bin']
+Backend: nllb
+Input: C:\Users\admin\Desktop\╨┐╤А╨╛╨╡╨║╤В╤Л\DOJO\ru-abkhazian-translator\out\dev-input.pickle
+Output: C:\Users\admin\Desktop\╨┐╤А╨╛╨╡╨║╤В╤Л\DOJO\ru-abkhazian-translator\out\nllb-dev-output.json
+Loaded 20 items
+Backend: nllb
+Weights directory: C:\Users\admin\Desktop\╨┐╤А╨╛╨╡╨║╤В╤Л\DOJO\ru-abkhazian-translator\weights
+CUDA available: False
+Inference device: cpu
+
+Loading weights:   0%|          | 0/509 [00:00<?, ?it/s]
+Loading weights: 100%|тЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИтЦИ| 509/509 [00:00<00:00, 6319.43it/s]
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=200) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+WARN: projected runtime exceeds 30 min contest limit
+Done in 80.7s (4.03s per item)
+Projected time for 515 items: 2078s (budget 1800s)
+Wrote 20 translations to C:\Users\admin\Desktop\╨┐╤А╨╛╨╡╨║╤В╤Л\DOJO\ru-abkhazian-translator\out\nllb-dev-output.json
+Items evaluated: 20
+Corpus BLEU: 0.44
+Mean sentence BLEU: 2.53
+Signature: nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0

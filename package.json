@@ -1,0 +1,12 @@
+{
+  "name": "ru-abkhazian-translator",
+  "private": true,
+  "scripts": {
+    "test": "python -m unittest discover -s tests -v",
+    "package-dry": "python scripts/package_submission.py --dry-run",
+    "preflight": "python scripts/preflight_submission.py --skip-tests"
+  },
+  "devDependencies": {
+    "nx": "21.3.11"
+  }
+}

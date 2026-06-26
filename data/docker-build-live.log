@@ -1,0 +1,311 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 458B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime
+#2 DONE 1.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 347B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 resolve cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69 0.0s done
+#4 sha256:10de309e4bd3a9b6e85651ad3b62f89b2edb97e37b3c60fd955719d2322dfa24 99B / 99B 1.7s done
+#4 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 5.5s done
+#4 sha256:2362a4cda2d4006cd22de03a70cc8bc652a4780e2531314b88acd9c539d010b2 7.21MB / 7.21MB 299.9s done
+#4 sha256:66587c81b81a58d07e40c48d900a1517516bbf58c4378c687d89d645824f5e5f 30.45MB / 30.45MB 200.2s done
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.64GB / 3.71GB 1318.3s
+#4 extracting sha256:66587c81b81a58d07e40c48d900a1517516bbf58c4378c687d89d645824f5e5f 0.7s done
+#4 extracting sha256:2362a4cda2d4006cd22de03a70cc8bc652a4780e2531314b88acd9c539d010b2 0.3s done
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.65GB / 3.71GB 1323.5s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 224.96MB 8.5s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.67GB / 3.71GB 1328.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.68GB / 3.71GB 1334.0s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 431.12MB 17.5s
+#5 transferring context: 556.62MB 22.6s
+#5 transferring context: 689.52MB 27.7s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.71GB / 3.71GB 1346.4s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 873.56MB 32.8s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.73GB / 3.71GB 1355.6s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 1.02GB 37.9s
+#5 transferring context: 1.18GB 43.0s
+#5 transferring context: 1.34GB 48.1s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.75GB / 3.71GB 1366.2s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 1.49GB 53.2s
+#5 transferring context: 1.65GB 58.3s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.78GB / 3.71GB 1377.3s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 1.86GB 63.4s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.80GB / 3.71GB 1386.4s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 2.01GB 68.5s
+#5 transferring context: 2.16GB 73.6s
+#5 transferring context: 2.30GB 78.6s
+#5 ...
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.82GB / 3.71GB 1397.2s
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 2.45GB 83.7s
+#5 transferring context: 2.49GB 85.0s done
+#5 DONE 85.0s
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.84GB / 3.71GB 1403.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.85GB / 3.71GB 1408.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.85GB / 3.71GB 1413.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.86GB / 3.71GB 1418.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.87GB / 3.71GB 1423.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.89GB / 3.71GB 1428.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.90GB / 3.71GB 1433.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.91GB / 3.71GB 1439.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.92GB / 3.71GB 1444.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.93GB / 3.71GB 1449.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.94GB / 3.71GB 1454.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.95GB / 3.71GB 1459.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.97GB / 3.71GB 1464.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.98GB / 3.71GB 1469.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 2.99GB / 3.71GB 1474.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.00GB / 3.71GB 1479.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.01GB / 3.71GB 1484.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.02GB / 3.71GB 1489.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.03GB / 3.71GB 1495.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.04GB / 3.71GB 1500.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.05GB / 3.71GB 1505.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.05GB / 3.71GB 1510.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.06GB / 3.71GB 1515.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.07GB / 3.71GB 1520.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.08GB / 3.71GB 1525.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.10GB / 3.71GB 1530.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.11GB / 3.71GB 1535.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.12GB / 3.71GB 1541.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.13GB / 3.71GB 1546.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.14GB / 3.71GB 1551.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.15GB / 3.71GB 1556.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.16GB / 3.71GB 1561.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.17GB / 3.71GB 1566.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.18GB / 3.71GB 1571.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.19GB / 3.71GB 1576.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.20GB / 3.71GB 1581.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.21GB / 3.71GB 1586.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.22GB / 3.71GB 1591.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.23GB / 3.71GB 1596.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.24GB / 3.71GB 1602.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.26GB / 3.71GB 1607.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.27GB / 3.71GB 1612.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.28GB / 3.71GB 1617.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.29GB / 3.71GB 1622.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.30GB / 3.71GB 1627.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.31GB / 3.71GB 1632.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.32GB / 3.71GB 1637.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.33GB / 3.71GB 1642.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.34GB / 3.71GB 1647.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.35GB / 3.71GB 1653.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.36GB / 3.71GB 1658.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.37GB / 3.71GB 1663.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.38GB / 3.71GB 1668.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.39GB / 3.71GB 1673.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.40GB / 3.71GB 1678.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.41GB / 3.71GB 1683.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.43GB / 3.71GB 1688.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.44GB / 3.71GB 1693.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.45GB / 3.71GB 1698.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.46GB / 3.71GB 1703.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.47GB / 3.71GB 1708.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.48GB / 3.71GB 1714.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.49GB / 3.71GB 1719.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.50GB / 3.71GB 1724.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.51GB / 3.71GB 1729.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.52GB / 3.71GB 1734.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.53GB / 3.71GB 1739.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.54GB / 3.71GB 1744.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.55GB / 3.71GB 1749.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.57GB / 3.71GB 1754.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.58GB / 3.71GB 1759.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.59GB / 3.71GB 1764.9s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.60GB / 3.71GB 1770.0s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.61GB / 3.71GB 1775.1s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.62GB / 3.71GB 1780.2s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.63GB / 3.71GB 1785.3s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.64GB / 3.71GB 1790.4s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.65GB / 3.71GB 1795.5s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.66GB / 3.71GB 1800.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.68GB / 3.71GB 1805.6s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.69GB / 3.71GB 1810.7s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.70GB / 3.71GB 1815.8s
+#4 sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 3.71GB / 3.71GB 1819.6s done
+#4 extracting sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7
+#4 extracting sha256:8cd125082f34b8feeb864ed7ff98cd3c2b6009ad5bd7d873966cf75f90936eb7 43.7s done
+#4 DONE 1863.4s
+
+#4 [1/4] FROM cr.yandex/crp2q2b12lka2f8enigt/pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime@sha256:dab81780fd94483b67b4b5679cc0024939b08e48540d39476d284cb29002ed69
+#4 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#4 extracting sha256:10de309e4bd3a9b6e85651ad3b62f89b2edb97e37b3c60fd955719d2322dfa24 0.0s done
+#4 DONE 1863.4s
+
+#6 [2/4] RUN pip3 install --no-cache-dir     "accelerate"     "sentencepiece"     "transformers==5.5.0"
+#6 1.830 Collecting accelerate
+#6 2.857   Downloading accelerate-1.13.0-py3-none-any.whl.metadata (19 kB)
+#6 3.365 Collecting sentencepiece
+#6 3.535   Downloading sentencepiece-0.2.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+#6 3.784 Collecting transformers==5.5.0
+#6 3.947   Downloading transformers-5.5.0-py3-none-any.whl.metadata (32 kB)
+#6 4.344 Collecting huggingface-hub<2.0,>=1.5.0 (from transformers==5.5.0)
+#6 4.497   Downloading huggingface_hub-1.16.1-py3-none-any.whl.metadata (14 kB)
+#6 4.536 Requirement already satisfied: numpy>=1.17 in /opt/conda/lib/python3.11/site-packages (from transformers==5.5.0) (2.3.2)
+#6 4.536 Requirement already satisfied: packaging>=20.0 in /opt/conda/lib/python3.11/site-packages (from transformers==5.5.0) (25.0)
+#6 4.538 Requirement already satisfied: pyyaml>=5.1 in /opt/conda/lib/python3.11/site-packages (from transformers==5.5.0) (6.0.2)
+#6 5.504 Collecting regex>=2025.10.22 (from transformers==5.5.0)
+#6 5.670   Downloading regex-2026.5.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+#6 6.216 Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==5.5.0)
+#6 6.370   Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+#6 6.539 Collecting typer (from transformers==5.5.0)
+#6 6.689   Downloading typer-0.25.1-py3-none-any.whl.metadata (15 kB)
+#6 7.018 Collecting safetensors>=0.4.3 (from transformers==5.5.0)
+#6 7.178   Downloading safetensors-0.7.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#6 7.184 Requirement already satisfied: tqdm>=4.27 in /opt/conda/lib/python3.11/site-packages (from transformers==5.5.0) (4.67.1)
+#6 7.186 Requirement already satisfied: filelock>=3.10.0 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub<2.0,>=1.5.0->transformers==5.5.0) (3.18.0)
+#6 7.189 Requirement already satisfied: fsspec>=2023.5.0 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub<2.0,>=1.5.0->transformers==5.5.0) (2025.7.0)
+#6 7.369 Collecting hf-xet<2.0.0,>=1.4.3 (from huggingface-hub<2.0,>=1.5.0->transformers==5.5.0)
+#6 7.518   Downloading hf_xet-1.5.0-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+#6 7.697 Collecting httpx<1,>=0.23.0 (from huggingface-hub<2.0,>=1.5.0->transformers==5.5.0)
+#6 7.847   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#6 7.867 Requirement already satisfied: typing-extensions>=4.1.0 in /opt/conda/lib/python3.11/site-packages (from huggingface-hub<2.0,>=1.5.0->transformers==5.5.0) (4.14.1)
+#6 8.034 Collecting anyio (from httpx<1,>=0.23.0->huggingface-hub<2.0,>=1.5.0->transformers==5.5.0)
+#6 8.182   Downloading anyio-4.13.0-py3-none-any.whl.metadata (4.5 kB)
+#6 8.192 Requirement already satisfied: certifi in /opt/conda/lib/python3.11/site-packages (from httpx<1,>=0.23.0->huggingface-hub<2.0,>=1.5.0->transformers==5.5.0) (2025.8.3)
+#6 8.360 Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface-hub<2.0,>=1.5.0->transformers==5.5.0)
+#6 8.509   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#6 8.548 Requirement already satisfied: idna in /opt/conda/lib/python3.11/site-packages (from httpx<1,>=0.23.0->huggingface-hub<2.0,>=1.5.0->transformers==5.5.0) (3.10)
+#6 8.705 Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->huggingface-hub<2.0,>=1.5.0->transformers==5.5.0)
+#6 8.858   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#6 8.911 Requirement already satisfied: psutil in /opt/conda/lib/python3.11/site-packages (from accelerate) (7.0.0)
+#6 8.912 Requirement already satisfied: torch>=2.0.0 in /opt/conda/lib/python3.11/site-packages (from accelerate) (2.8.0+cu126)
+#6 8.950 Requirement already satisfied: sympy>=1.13.3 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (1.14.0)
+#6 8.950 Requirement already satisfied: networkx in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (3.5)
+#6 8.950 Requirement already satisfied: jinja2 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (3.1.6)
+#6 8.951 Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.6.77 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.77)
+#6 8.952 Requirement already satisfied: nvidia-cuda-runtime-cu12==12.6.77 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.77)
+#6 8.953 Requirement already satisfied: nvidia-cuda-cupti-cu12==12.6.80 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.80)
+#6 8.955 Requirement already satisfied: nvidia-cudnn-cu12==9.10.2.21 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (9.10.2.21)
+#6 8.958 Requirement already satisfied: nvidia-cublas-cu12==12.6.4.1 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.4.1)
+#6 8.959 Requirement already satisfied: nvidia-cufft-cu12==11.3.0.4 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (11.3.0.4)
+#6 8.960 Requirement already satisfied: nvidia-curand-cu12==10.3.7.77 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (10.3.7.77)
+#6 8.961 Requirement already satisfied: nvidia-cusolver-cu12==11.7.1.2 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (11.7.1.2)
+#6 8.962 Requirement already satisfied: nvidia-cusparse-cu12==12.5.4.2 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.5.4.2)
+#6 8.963 Requirement already satisfied: nvidia-cusparselt-cu12==0.7.1 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (0.7.1)
+#6 8.965 Requirement already satisfied: nvidia-nccl-cu12==2.27.3 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (2.27.3)
+#6 8.965 Requirement already satisfied: nvidia-nvtx-cu12==12.6.77 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.77)
+#6 8.967 Requirement already satisfied: nvidia-nvjitlink-cu12==12.6.85 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (12.6.85)
+#6 8.968 Requirement already satisfied: nvidia-cufile-cu12==1.11.1.6 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (1.11.1.6)
+#6 8.970 Requirement already satisfied: triton==3.4.0 in /opt/conda/lib/python3.11/site-packages (from torch>=2.0.0->accelerate) (3.4.0)
+#6 8.982 Requirement already satisfied: setuptools>=40.8.0 in /opt/conda/lib/python3.11/site-packages (from triton==3.4.0->torch>=2.0.0->accelerate) (79.0.1)
+#6 8.990 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/lib/python3.11/site-packages (from sympy>=1.13.3->torch>=2.0.0->accelerate) (1.3.0)
+#6 8.998 Requirement already satisfied: click>=8.2.1 in /opt/conda/lib/python3.11/site-packages (from typer->transformers==5.5.0) (8.2.1)
+#6 9.158 Collecting shellingham>=1.3.0 (from typer->transformers==5.5.0)
+#6 9.313   Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+#6 9.511 Collecting rich>=13.8.0 (from typer->transformers==5.5.0)
+#6 9.663   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+#6 9.841 Collecting annotated-doc>=0.0.2 (from typer->transformers==5.5.0)
+#6 9.992   Downloading annotated_doc-0.0.4-py3-none-any.whl.metadata (6.6 kB)
+#6 10.19 Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers==5.5.0)
+#6 10.33   Downloading markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+#6 10.35 Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /opt/conda/lib/python3.11/site-packages (from rich>=13.8.0->typer->transformers==5.5.0) (2.19.2)
+#6 10.51 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers==5.5.0)
+#6 10.66   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#6 10.68 Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/lib/python3.11/site-packages (from jinja2->torch>=2.0.0->accelerate) (3.0.2)
+#6 10.84 Downloading transformers-5.5.0-py3-none-any.whl (10.2 MB)
+#6 15.41    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 10.2/10.2 MB 2.4 MB/s eta 0:00:00
+#6 15.56 Downloading huggingface_hub-1.16.1-py3-none-any.whl (668 kB)
+#6 15.80    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 668.2/668.2 kB 2.9 MB/s eta 0:00:00
+#6 15.96 Downloading hf_xet-1.5.0-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.5 MB)
+#6 18.39    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 4.5/4.5 MB 1.8 MB/s eta 0:00:00
+#6 18.54 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#6 18.73 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#6 18.95 Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+#6 21.54    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 3.3/3.3 MB 1.3 MB/s eta 0:00:00
+#6 21.70 Downloading accelerate-1.13.0-py3-none-any.whl (383 kB)
+#6 22.14 Downloading sentencepiece-0.2.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+#6 23.38    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 1.4/1.4 MB 1.5 MB/s eta 0:00:00
+#6 23.54 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#6 23.72 Downloading regex-2026.5.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (799 kB)
+#6 24.27    тФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБтФБ 799.8/799.8 kB 1.5 MB/s eta 0:00:00
+#6 24.42 Downloading safetensors-0.7.0-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (507 kB)
+#6 23.27 Downloading typer-0.25.1-py3-none-any.whl (58 kB)
+#6 23.46 Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+#6 23.62 Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+#6 23.98 Downloading markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+#6 24.19 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#6 24.36 Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+#6 24.52 Downloading anyio-4.13.0-py3-none-any.whl (114 kB)
+#6 24.79 Installing collected packages: shellingham, sentencepiece, safetensors, regex, mdurl, hf-xet, h11, anyio, annotated-doc, markdown-it-py, httpcore, rich, httpx, typer, huggingface-hub, tokenizers, accelerate, transformers
+#6 30.47 
+#6 30.48 Successfully installed accelerate-1.13.0 annotated-doc-0.0.4 anyio-4.13.0 h11-0.16.0 hf-xet-1.5.0 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-1.16.1 markdown-it-py-4.2.0 mdurl-0.1.2 regex-2026.5.9 rich-15.0.0 safetensors-0.7.0 sentencepiece-0.2.1 shellingham-1.5.4 tokenizers-0.22.2 transformers-5.5.0 typer-0.25.1
+#6 30.48 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#6 DONE 32.2s
+
+#7 [3/4] WORKDIR /workspace
+#7 DONE 0.1s
+
+#8 [4/4] COPY . .
+#8 DONE 4.1s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 58.9s done
+#9 exporting manifest sha256:48a47bd6eedfe1aed2faf110a4d562977a0718abb3330911d0514de0eb5e9427
+#9 exporting manifest sha256:48a47bd6eedfe1aed2faf110a4d562977a0718abb3330911d0514de0eb5e9427 0.2s done
+#9 exporting config sha256:6a94dc8c52f9f2ab802739b195d92a56a02ec9d771f188c131312f9081927bea
+#9 exporting config sha256:6a94dc8c52f9f2ab802739b195d92a56a02ec9d771f188c131312f9081927bea 0.0s done
+#9 exporting attestation manifest sha256:03ced2fb995bec5deb8c0f57e58a2f9625d7e5c3c0c527a81a74caaf1f9a0496 0.0s done
+#9 exporting manifest list sha256:0146ccaa0d0ff3e2bc04f2d6b773d8afed59687cb0f06fd94b5146c37e01aa9b 0.0s done
+#9 naming to docker.io/library/ru-abkhazian-translator:latest done
+#9 ERROR: image "docker.io/library/ru-abkhazian-translator:latest": already exists
+------
+ > exporting to image:
+------
+ERROR: failed to build: failed to solve: image "docker.io/library/ru-abkhazian-translator:latest": already exists
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/z0itvk436rfflsvdruokb3y9p

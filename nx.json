@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "namedInputs": {
+    "default": ["{projectRoot}/**/*"]
+  },
+  "targetDefaults": {
+    "docker-build": {
+      "cache": false
+    },
+    "eval-bleu": {
+      "cache": false
+    }
+  }
+}

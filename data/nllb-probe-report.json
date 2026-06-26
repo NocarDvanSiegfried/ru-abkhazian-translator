@@ -1,0 +1,27 @@
+{
+  "lang_codes": {
+    "rus_Cyrl": {
+      "builtin": true,
+      "needs_extension": false
+    },
+    "abk_Cyrl": {
+      "builtin": false,
+      "needs_extension": true
+    }
+  },
+  "recommended_model": "facebook/nllb-200-distilled-600M",
+  "extension_required": true,
+  "notes": "abk_Cyrl is not in NLLB-200 FLORES list; add language token + resize embeddings before RU→AB fine-tune (Chechen/Lezgin recipe).",
+  "model": "facebook/nllb-200-distilled-600M",
+  "tokenizer_vocab_size": 256204,
+  "token_ids": {
+    "rus_Cyrl": 256147,
+    "abk_Cyrl": null
+  },
+  "decision": {
+    "primary_model": "facebook/nllb-200-distilled-600M",
+    "alternate_model": "facebook/nllb-200-distilled-1.3B",
+    "action": "extend_tokenizer_with_abk_Cyrl_then_finetune",
+    "rationale": "rus_Cyrl is built-in; abk_Cyrl is absent from FLORES-200 — add language token, resize embeddings, seed from rus_Cyrl, then Seq2Seq fine-tune on ab-ru-parallel.csv."
+  }
+}
